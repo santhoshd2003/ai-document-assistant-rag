@@ -1,0 +1,47 @@
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
+.layout { display: flex; height: 100vh; background: #f8fafc; color: #0f172a; }
+
+/* Sidebar */
+.sidebar { width: 280px; background: #1e293b; color: #f8fafc; padding: 20px; display: flex; flex-direction: column; gap: 16px; }
+.sidebar h2 { font-size: 1.25rem; }
+.subtitle { font-size: 0.8rem; color: #94a3b8; margin-top: -10px; }
+.upload-btn { background: #3b82f6; color: white; text-align: center; padding: 10px; border-radius: 8px; cursor: pointer; font-weight: 600; font-size: 0.9rem; }
+.upload-btn:hover { background: #2563eb; }
+.doc-section h3 { font-size: 0.75rem; text-transform: uppercase; color: #94a3b8; margin-bottom: 8px; letter-spacing: 0.05em; }
+.doc-item, .doc-row { display: flex; align-items: center; justify-content: space-between; width: 100%; background: transparent; border: 1px solid #334155; color: #e2e8f0; border-radius: 6px; margin-bottom: 6px; font-size: 0.85rem; }
+.doc-item { padding: 8px 10px; cursor: pointer; text-align: left; }
+.doc-item.active, .doc-row.active { background: #334155; border-color: #60a5fa; }
+.doc-name { flex: 1; background: none; border: none; color: inherit; padding: 8px 10px; text-align: left; cursor: pointer; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.delete-btn { background: none; border: none; color: #94a3b8; padding: 8px; cursor: pointer; }
+.delete-btn:hover { color: #f87171; }
+
+/* Main Chat Area */
+.chat-panel { flex: 1; display: flex; flex-direction: column; }
+.chat-header { padding: 14px 24px; background: white; border-bottom: 1px solid #e2e8f0; font-size: 0.9rem; color: #475569; }
+.error-banner { background: #fee2e2; color: #b91c1c; padding: 10px 24px; font-size: 0.85rem; }
+.messages { flex: 1; padding: 24px; overflow-y: auto; display: flex; flex-direction: column; gap: 16px; }
+.empty-state { margin: auto; max-width: 460px; text-align: center; color: #64748b; line-height: 1.5; }
+
+.message { max-width: 78%; padding: 14px 18px; border-radius: 12px; line-height: 1.5; font-size: 0.95rem; }
+.message.user { align-self: flex-end; background: #2563eb; color: white; }
+.message.assistant { align-self: flex-start; background: white; border: 1px solid #e2e8f0; box-shadow: 0 1px 2px rgba(0,0,0,0.04); }
+.message.loading { color: #64748b; font-style: italic; }
+
+.badge { display: inline-block; font-size: 0.75rem; font-weight: 600; padding: 3px 8px; border-radius: 99px; margin-bottom: 8px; }
+.badge.verified { background: #dcfce7; color: #166534; }
+.badge.unverified { background: #fef3c7; color: #92400e; }
+
+/* Citations */
+.citations { margin-top: 14px; padding-top: 12px; border-top: 1px solid #f1f5f9; }
+.citations h4 { font-size: 0.78rem; text-transform: uppercase; color: #64748b; margin-bottom: 8px; }
+.citation-card { background: #f8fafc; border-left: 3px solid #3b82f6; padding: 8px 12px; border-radius: 4px; margin-bottom: 8px; font-size: 0.85rem; }
+.citation-meta { display: flex; justify-content: space-between; font-weight: 600; color: #334155; margin-bottom: 4px; }
+.page-pill { background: #e0e7ff; color: #3730a3; padding: 1px 6px; border-radius: 4px; font-size: 0.75rem; }
+.citation-card blockquote { color: #475569; font-style: italic; }
+
+/* Input Bar */
+.input-bar { display: flex; gap: 10px; padding: 16px 24px; background: white; border-top: 1px solid #e2e8f0; }
+.input-bar input { flex: 1; padding: 12px 14px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 0.95rem; outline: none; }
+.input-bar input:focus { border-color: #3b82f6; }
+.input-bar button { background: #2563eb; color: white; border: none; padding: 0 22px; border-radius: 8px; font-weight: 600; cursor: pointer; }
+.input-bar button:disabled { background: #94a3b8; cursor: not-allowed; }

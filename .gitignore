@@ -1,0 +1,37 @@
+Secrets & Environment Variables (CRITICAL: Never push API keys!)
+
+.env
+.env.*
+*.env
+
+Python Virtual Environment & Cache
+
+venv/
+.venv/
+pycache/
+*.py[cod]
+*$py.class
+
+Local Vector Storage, Uploaded Files & Sample Scripts
+
+chroma_db/
+uploaded_pdfs/
+temp_uploads/
+*.pdf
+make_sample_pdf.py
+
+React / Node Dependencies & Build Output
+
+node_modules/
+dist/
+dist-ssr/
+.vite/
+*.local
+
+Logs & OS / Editor Metadata
+
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+python-multipart
+python-dotenv
+openai
+pydantic
+chromadb
+pymupdf
+langchain-text-splitters
+rank_bm25
+flashrank
