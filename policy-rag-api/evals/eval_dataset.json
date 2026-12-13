@@ -1,0 +1,32 @@
+[
+  {
+    "question": "When are full-time employees eligible for hybrid work, and what is the office split?",
+    "ground_truth": "Full-time employees are eligible for hybrid work with 3 days in office and 2 days remote after completing their 90-day probation period.",
+    "expected_answered": true
+  },
+  {
+    "question": "What are the core collaboration hours and who must approve permanent remote work?",
+    "ground_truth": "Employees must be reachable on Slack and Microsoft Teams between 10:30 AM and 3:30 PM IST. Permanent remote work requires written approval from both the VP of Engineering and HR.",
+    "expected_answered": true
+  },
+  {
+    "question": "How many annual leave days can be carried forward, and when does the extra balance expire?",
+    "ground_truth": "A maximum of 6 unused annual leave days can be carried forward to the next calendar year, and any balance above 6 days expires on December 31.",
+    "expected_answered": true
+  },
+  {
+    "question": "How many sick days do employees get, and which form is needed after 3 consecutive working days?",
+    "ground_truth": "Employees receive 12 days of paid sick leave annually. Absences exceeding 3 consecutive working days require a valid medical certificate submitted via Form SL-02.",
+    "expected_answered": true
+  },
+  {
+    "question": "What are the daily meal limits for domestic and international business travel, and which portal code applies?",
+    "ground_truth": "Domestic business travel meals are reimbursed up to INR 1,800 per day with itemized GST receipts, international meals are capped at USD 65 per day, and claims must use Portal Code EXP-99 within 15 calendar days.",
+    "expected_answered": true
+  },
+  {
+    "question": "Does the company reimburse home Wi-Fi bills or gym memberships?",
+    "ground_truth": "The provided company policy does not contain information about home Wi-Fi or gym membership reimbursements.",
+    "expected_answered": false
+  }
+]
